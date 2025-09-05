@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Lato|Staatliches"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style/all.min.css" />
+    <link rel="stylesheet" href="style/style.css" />
+    <link
+      rel="stylesheet"
+      media="screen and (max-width: 768px)"
+      href="css/mobile.css"
+    />
+    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
+    <title>NewsGrid | Latest News</title>
+  </head>
+  <body>
+    <nav id="main-nav">
+      <div class="container">
+        <img src="img/logo.png" alt="NewsGrid" class="logo" />
+        <div class="social">
+          <a href="http://facebook.com" target="_blank"
+            ><i class="fab fa-facebook fa-2x"></i
+          ></a>
+          <a href="http://twitter.com" target="_blank"
+            ><i class="fab fa-twitter fa-2x"></i
+          ></a>
+          <a href="http://instagram.com" target="_blank"
+            ><i class="fab fa-instagram fa-2x"></i
+          ></a>
+          <a href="http://youtube.com" target="_blank"
+            ><i class="fab fa-youtube fa-2x"></i
+          ></a>
+        </div>
+        <ul>
+          <li><a class="current" href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Showcase -->
+    <header id="showcase">
+      <div class="container">
+        <div class="showcase-container">
+          <div class="showcase-content">
+            <div class="category category-sports">Sports</div>
+            <h1>Championship Highlights</h1>
+            <p>
+              The final match of the national championship brought thrilling
+              moments as the top teams battled fiercely for the title. Fans
+              cheered in excitement as the underdog team pulled off a remarkable
+              victory in the last minute.
+            </p>
+            <a href="article.html" class="btn btn-primary">Read More</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Home Articles -->
+    <section id="home-articles" class="py-2">
+      <div class="container">
+        <h2>Editor Picks</h2>
+        <div class="articles-container">
+          <article class="card">
+            <img src="img/articles/ent1.jpg" alt="" />
+            <div>
+              <div class="category category-ent">Entertainment</div>
+              <h3>
+                <a href="article.html">New Blockbuster Film Released</a>
+              </h3>
+              <p>
+                The latest blockbuster has hit theaters with record-breaking
+                ticket sales, captivating audiences with stunning visuals and an
+                engaging storyline that explores love, betrayal, and redemption.
+              </p>
+            </div>
+          </article>
+          <article class="card bg-dark">
+            <div class="category category-sports">Sports</div>
+            <h3>
+              <a href="article.html">City Marathon Draws Thousands</a>
+            </h3>
+            <p>
+              Runners from across the country participated in the annual city
+              marathon, showcasing endurance, determination, and community
+              spirit. The event raised funds for local charities supporting
+              youth sports programs.
+            </p>
+          </article>
+          <article class="card">
+            <img src="img/articles/tech1.jpg" alt="" />
+            <div class="category category-tech">Technology</div>
+            <h3>
+              <a href="article.html">AI Breakthrough Announced</a>
+            </h3>
+            <p>
+              Tech innovators revealed a new AI system capable of performing
+              complex tasks faster and more efficiently than previous models.
+              Experts predict it could revolutionize industries such as
+              healthcare and logistics.
+            </p>
+          </article>
+          <article class="card">
+            <div class="category category-sports">Sports</div>
+            <h3>
+              <a href="article.html">Local Team Wins Championship</a>
+            </h3>
+            <p>
+              The local basketball team celebrated a stunning championship
+              victory after months of intense training and competitive matches.
+              Fans flooded the streets in celebration, waving flags and banners.
+            </p>
+            <img src="img/articles/sports1.jpg" alt="" />
+          </article>
+          <article class="card">
+            <img src="img/articles/tech2.jpg" alt="" />
+            <div class="category category-tech">Technology</div>
+            <h3>
+              <a href="article.html">Innovative Smartphone Launch</a>
+            </h3>
+            <p>
+              The newest smartphone model introduces groundbreaking features,
+              including advanced cameras, longer battery life, and AI-driven
+              performance enhancements, making it a must-have gadget this year.
+            </p>
+          </article>
+          <article class="card bg-primary">
+            <div class="category category-sports">Sports</div>
+            <h3>
+              <a href="article.html">Soccer Season Kicks Off</a>
+            </h3>
+            <p>
+              The soccer season officially began with exciting matches across
+              the league, highlighting emerging talent and strategic plays that
+              promise a thrilling year for fans and teams alike.
+            </p>
+          </article>
+          <article class="card">
+            <div>
+              <div class="category category-ent">Entertainment</div>
+              <h3>
+                <a href="article.html">Music Festival Announced</a>
+              </h3>
+              <p>
+                This summer, the city hosts a vibrant music festival featuring
+                top international artists, live performances, and immersive
+                experiences for music lovers of all ages.
+              </p>
+            </div>
+            <img src="img/articles/ent2.jpg" alt="" />
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="main-footer" class="py-2">
+      <div class="container footer-container">
+        <div>
+          <img src="img/logo_light.png" alt="NewsGrid" class="logo"/>
+          <p>
+            NewsGrid delivers timely and reliable news coverage from around the
+            world. Stay informed with our expert analysis and breaking stories
+            on sports, entertainment, and technology.
+          </p>
+        </div>
+        <div>
+          <h3>Email Newsletter</h3>
+          <p>
+            Subscribe to receive the latest headlines and special updates
+            directly in your inbox, curated by our editorial team.
+          </p>
+          <form>
+            <input type="email" placeholder="Enter Email..." />
+            <input type="submit" value="Subscribe" class="btn btn-primary" />
+          </form>
+        </div>
+        <div>
+          <h3>Site Links</h3>
+          <ul class="list">
+            <li><a href="#">Help & Support</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="join_info">
+          <h2>Join Our Club</h2>
+          <p>
+            Become a part of our exclusive community and gain access to special
+            events, newsletters, and insider content curated for members only.
+          </p>
+          <a href="#" class="btn btn-secondary">Join Now</a>
+        </div>
+        <div>
+          <p>Copyright &copy; 2019, All Rights Reserved</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
